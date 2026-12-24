@@ -1,0 +1,41 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Manushi &amp; Rutul celebrations</title><meta name="claude:search" content="Wedding invitation website for Manushi and Rutul. Tap to open, see the order of functions, open one for its time and venue, and get directions. Ivory paper, fine serif type and olive buttons.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{margin:0;background:#f7e9e4;color:#571c27;font:18px/1.6 "Cormorant Garamond",serif;text-align:center}
+main{max-width:460px;margin:auto;padding:24px}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:400;line-height:1.15;margin:.4em 0}
+h1{font-size:44px}h2{font-size:28px}h3{font-size:21px}
+a{color:inherit}
+.box{background:#fffaf6;border-radius:160px 160px 8px 8px;border:1px solid #c98a3d;padding:56px 22px 24px;margin:32px 0}
+.row{display:block;text-decoration:none;padding:16px 0;border-top:1px solid #e5c9b8}
+.btn{display:inline-block;background:#571c27;color:#fff;border:0;border-radius:40px;padding:12px 26px;font:17px "Cormorant Garamond",serif;text-decoration:none;cursor:pointer}
+.open{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.d{color:#a3631f;font-style:italic}
+body{background:#f2eee0;color:#33362a;font-size:19px}main{padding:28px 22px}
+h1{font-size:46px;font-style:italic}h2{font-size:32px}h3{font-size:23px}
+.d{color:#a2714a}.cap,.btn{font:11px "DM Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase}.cap{color:#a2714a}
+.box{background:#faf7ec;border:1px solid #e6dfc6;border-radius:4px;padding:26px 20px;text-align:left}
+.tan{background:#eee5c9}.row{border-color:#e0d9c3}.row .t{font:12px "DM Sans",sans-serif;color:#777765}
+.row .t{display:block;white-space:pre-line}.row b{float:right;color:#a2714a;font-weight:400}
+.btn{background:#323b29;padding:13px 22px}.ring{background:none;color:#a2714a;border:1px solid #cdb894;border-radius:50px;padding:20px 40px}
+.open h1{font-size:40px}i.a{color:#a2714a}
+</style><main></main>
+<script>
+const home=["Shital Chhaya Apartment","Suketu Society, Ahmedabad",'https://www.google.com/maps/dir/?api=1&destination=Shital+Chhaya+Apartment%2C+Suketu+Society%2C+Ahmedabad'],
+V=[home,["Aarav Party Lawn","New Science City Road, Ognaj, Ahmedabad","https://www.google.com/maps/dir/?api=1&destination=23.10141,72.5143111"],["The Primo by Mann & Salwa","Rajpath Rangoli Road, Ahmedabad","https://www.google.com/maps/dir/?api=1&destination=23.0326166,72.4801084"]],
+E=[["ganesh","Ganesh Matli","Sunday, 31 January 2027","8:30 AM",0,"As the morning begins, we welcome Lord Ganesha home and set the sacred matli, asking him to remove every obstacle and bless the days ahead.","Where it all begins"],
+["mehendi","Mehendi","Sunday, 31 January 2027","11:00 AM",0,"Cones of henna, the hum of folk songs and laughter in every corner. Come sit with the bride as her hands fill with colour.","Colours of love"],
+["sangeet","Ring Ceremony and Sangeet","Monday, 1 February 2027","Ring ceremony 7:00 PM\nSangeet 8:00 PM",1,"Two rings, one promise. Then the lights come up and both families take the floor for a night of music and dance. Only blessings.","An evening to dance"],
+["wedding","Wedding","Tuesday, 2 February 2027","Jaan Aagman 10:30 AM\nHast Melap 12:39 PM",2,"The jaan arrives, the mandap glows and, at Hast Melap, two hands meet for a lifetime. Stand with us as we take our vows. Only blessings.","Forever starts here"]];
+const venue=i=>`<h3>${V[i][0]}</h3><p>${V[i][1]}</p><a class="btn" target="_blank" rel="noopener" href="${V[i][2]||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(V[i].join(', '))}">Get directions</a>`;
+const m=document.querySelector('main'),names='<h1>Manushi &amp; Rutul</h1>';
+function show(){const k=location.hash.slice(1),e=E.find(x=>x[0]===k);
+const n=E.indexOf(e);
+if(e)m.innerHTML=`<p class="cap"><a href="#celebrations">← All celebrations</a></p><p class="cap">${e[2]}</p><h1 style="font-style:normal">${e[1]}</h1><div class="box"><p class="cap">The details</p><h2>${e[6]}</h2><p>${e[5]}</p><p class="cap">Time</p><p style="white-space:pre-line">${e[3]}</p></div><div class="box tan"><p class="cap">The venue</p>${venue(e[4])}</div><p class="cap">${n?`<a href="#${E[n-1][0]}">← Previous</a> &nbsp; `:''}${n<3?`<a href="#${E[n+1][0]}">Next celebration →</a>`:''}</p>`;
+else if(k!=="celebrations")m.innerHTML=`<div class="open"><p class="cap">The wedding of</p><h1>Manushi <i class="a">&amp;</i> Rutul</h1><p class="a">——— ◇ ———</p><p class="cap">31.01 – 02.02.2027, Ahmedabad</p><button class="btn ring">↑<br>Tap to open</button></div>`;
+else m.innerHTML=`<p class="cap">Manushi &amp; Rutul, Ahmedabad 2027</p><p class="cap">— The celebrations —</p><h1 style="font-style:normal">Wedding<br>Celebrations</h1><p class="d">31 January to 2 February 2027</p><div class="box"><p class="cap">The ceremonies</p><h2>Order of events</h2>${E.map((x,i)=>`<a class="row" href="#${x[0]}"><b>↗</b><span class="cap">${x[2]}</span><h3>${x[1]}</h3><span class="t">${x[3]}</span></a>`).join('')}</div><div class="box tan"><p class="cap">The venues</p><h2>Where to join us</h2>${V.map((v,i)=>venue(i)).join('')}</div><p class="cap">With love and blessings<br>Tap any ceremony for details</p>`;
+const b=m.querySelector('button');if(b)b.onclick=()=>{location.hash="celebrations"};scrollTo(0,0)}
+onhashchange=show;show();
+</script>
